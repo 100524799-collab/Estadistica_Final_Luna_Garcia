@@ -33,7 +33,7 @@ El estudio se divide en dos fases complementarias. La primera se centra en el an
 | Archivo o carpeta | Descripción |
 |---|---|
 | `Estadistica_Fase I__Luna_Garcia.R` | Script correspondiente al análisis exploratorio de la primera fase. |
-| `Modelizacion_Estadistica_Definitiva.R` | Script de regresión lineal múltiple y Análisis de Componentes Principales. |
+| `Estadistica_Fase II_Luna Garcia.R.R` | Script de regresión lineal múltiple y Análisis de Componentes Principales. |
 | `GlobalTemperatures.csv` | Datos mensuales de temperatura terrestre global. |
 | `GlobalLandTemperaturesByMajorCity.csv` | Datos mensuales de temperatura de las principales ciudades del mundo. |
 | `figuras/` | Representaciones gráficas generadas durante el análisis. |
